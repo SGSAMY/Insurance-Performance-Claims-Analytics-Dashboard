@@ -108,6 +108,13 @@ SUM(InsuranceData[ClaimAmount])
 
 ## Author
 
-Satheesh Gurusamy
+### Satheesh Gurusamy
 
-This project was created as part of my Business Intelligence and Data Analytics portfolio to demonstrate Power BI, DAX, KPI reporting, and enterprise dashboard storytelling capabilities.
+## Connect
+
+### LinkedIn
+
+https://www.linkedin.com/in/satheeshgurusamy
+
+### GitHub:
+https://github.com/SGSAMY
